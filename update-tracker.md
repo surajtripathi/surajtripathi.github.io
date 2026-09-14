@@ -5,3 +5,5 @@ Add -- 647. Palindromic Substrings, editorial -- binar
 * Palindromic trees (also known as EERTREE).
 * Suffix Arrays with quick Lowest common Ancestor (LCA) lookups in O(N) time.
 * Manacher's algorithm. It's basically Approach #3, on steroids in O(N) time.
+
+Add -- 312. burst balloons --> https://leetcode.com/problems/burst-balloons/editorial/
